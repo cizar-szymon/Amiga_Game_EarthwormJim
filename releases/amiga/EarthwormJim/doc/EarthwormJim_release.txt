@@ -1,0 +1,23 @@
+Earthworm Jim dla Amigi - historia wydan
+========================================
+
+Bledy zglaszaj klawiszem F10 (albo Help) w grze: zapisuje stan gry i obraz
+i otwiera okno zgloszenia. Podaj numer wydania (tytul okna ustawien albo
+"Version EarthwormJim" w Shellu).
+
+0.01 (11.12.2026) - pierwsza wersja testowa
+- Gra z Mega Drive dziala natywnie na 68060 (karta Warp): logo, tytul,
+  demo, menu opcji, etapy gry.
+- Pelne tempo gry (NTSC, 60 klatek na sekunde, jak konsola USA) w rytmie
+  odswiezania ekranu; w etapach z przewijaniem kolumnami obraz ok. 40 klatek
+  na sekunde.
+- Klawiatura (Z strzal, X skok, A bicz), joystick (przycisk 1 strzal,
+  2 skok, oba naraz bicz) albo pad CD32.
+- Okno ustawien (po polsku albo po angielsku, wedlug jezyka Workbencha)
+  z dzialaniami gry i podgladem przyciskow.
+- Dzwiek z nagran dzwiekow gry przez Paule albo AHI, muzyka wczytywana przy
+  pierwszym uzyciu utworu.
+- Gra potrzebuje co najmniej 16 MB wolnej pamieci Fast; gdy jest mniej,
+  przed startem mowi o tym w okienku.
+- Esc z pytaniem; F10 / Help: zgloszenie bledu w oknie WarpReport na
+  Workbenchu.

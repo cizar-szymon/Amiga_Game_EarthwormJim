@@ -1,0 +1,97 @@
+EARTHWORM JIM for Amiga (with a Warp card)
+==========================================
+
+Earthworm Jim (Shiny Entertainment / Playmates, 1994) from the Mega Drive on
+the Amiga. This port runs the original Mega Drive game code directly on the
+68060 of the Warp card: the game CPU is not emulated, the Mega Drive
+hardware (graphics, sound, pad) is replaced by Amiga code. You need your own
+dump of the cartridge (see Install.txt).
+
+The port is made for the Amiga 500 / 1200 / 3000 / 4000 with a Warp card
+(Warp 560, 1240, 1260, 1260 Extreme, 7060) and a 68060. Tested on an A4000
+with a Warp 7060: the game always runs at full speed (60 logic frames per
+second); the picture runs at 60 frames per second, and in the stages with
+column scrolling (Peter Puppy, the underwater tunnels, the asteroid races)
+at about 40 frames per second. This is a test version (beta).
+
+
+REQUIREMENTS
+------------
+- Amiga with a 68060 (Warp card), AmigaOS 3.2; at least 16 MB of free Fast
+  RAM - with less the game says so in a window
+- RTG (Picasso96) - the Warp graphics, best a 60 Hz screen (HDMI)
+- mmu.library (MMULib, Thomas Richter, Aminet: util/libs/MMULib)
+- your own dump of the "Earthworm Jim (USA)" cartridge, 3 MB
+- sound: recordings of the game sounds in the sounds drawer (see
+  Install.txt); without them the game is silent
+- for bug reports: a working TCP/IP stack (e.g. Roadshow)
+
+
+STARTING
+--------
+Double-click "EarthwormJim". The settings window opens (in Polish or English,
+following the Workbench language):
+
+- Sound: Paula (fastest) or AHI.
+- Controls: the player's device - keyboard, joystick or CD32 pad. Next to
+  each action (directions, shot, jump, whip, Start, pause) the window shows
+  the key or button, "Change" changes it, a lamp lights up while you press it.
+- Play saves the settings and starts the game, the settings window closes.
+
+The game runs like an American Mega Drive (NTSC, 60 frames per second), in
+time with the screen refresh. The game texts are in English. The music of
+each piece loads when it is first used (about 0.3 s).
+
+The game texts name the Mega Drive pad buttons: A = shot, B = whip,
+C = jump (the game's default layout).
+
+
+KEYBOARD (default)
+------------------
+  cursor keys  move, aim
+  Z            shot
+  X            jump
+  A            whip
+  Return       Start (in a stage: game pause)
+  P            pause
+  Esc          question, a second Esc quits the game (another key returns)
+  F10, Help    bug report (below)
+
+
+JOYSTICK
+--------
+  button 1               shot
+  button 2               jump
+  buttons 1 and 2        whip (press both together)
+  outside a stage 1      Start
+  P                      pause
+
+CD32 pad: red = shot, blue = jump, green = whip, Play = Start,
+yellow = pause (can be changed in the settings window).
+
+
+BUG REPORTS (F10)
+-----------------
+F10 or Help stops the game and saves the drawer user/bugNNN in the game
+drawer: bugNNN.txt (version, your Amiga, settings, game state),
+bugNNN-screen.bmp (picture) and bugNNN.bin (console state). Then the
+WarpReport window opens on the Workbench: your e-mail (remembered for the
+next time) and a description of up to 1000 characters. "Send" sends the
+report with these files to the game server (TCP/IP needed), "Exit" closes
+the window without sending. After the window closes the game returns.
+Always give the version number (title of the settings window or
+"Version EarthwormJim" in the Shell).
+
+
+OPTIONS FOR ADVANCED USERS
+--------------------------
+The game program (EarthwormJimNative) takes options in the Shell, e.g.:
+  LOG=file       log of the program (diagnostics)
+
+
+RIGHTS
+------
+Earthworm Jim (C) 1994 Shiny Entertainment; published by Playmates
+Interactive (Virgin in Europe). Earthworm Jim is a trademark of its owners.
+This port contains no game code or data - only a program that runs your
+cartridge dump. Port code: GNU GPL 2 (doc/COPYING).

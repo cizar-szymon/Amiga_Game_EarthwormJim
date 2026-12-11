@@ -1,0 +1,23 @@
+Earthworm Jim for Amiga - release history
+=========================================
+
+Report bugs with F10 (or Help) in the game: it saves the game state and a
+picture and opens the report window. Give the release number (title of the
+settings window or "Version EarthwormJim" in the Shell).
+
+0.01 (11.12.2026) - first test version
+- The Mega Drive game runs natively on the 68060 (Warp card): logos, title,
+  demo, option menu, the game stages.
+- Full game speed (NTSC, 60 frames per second, like the US console) in time
+  with the screen refresh; in the stages with column scrolling the picture
+  runs at about 40 frames per second.
+- Keyboard (Z shot, X jump, A whip), joystick (button 1 shot, 2 jump, both
+  together whip) or CD32 pad.
+- Settings window (in Polish or English, following the Workbench language)
+  with the game's actions and a live view of the buttons.
+- Sound from recordings of the game sounds through Paula or AHI, music is
+  loaded when a piece is first used.
+- The game needs at least 16 MB of free Fast RAM; with less it says so in a
+  window before the start.
+- Esc with a question; F10 / Help: bug report in the WarpReport window on
+  the Workbench.
